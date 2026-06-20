@@ -1,0 +1,9 @@
+# Clase que representa un cliente en el restaurante
+
+class Cliente:
+    def __init__(self, nombre, telefono):
+        self.nombre = nombre
+        self.telefono = telefono
+
+    def __str__(self):
+        return f"Cliente: {self.nombre}, Teléfono: {self.telefono}"
